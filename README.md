@@ -8,12 +8,30 @@ Além da tecnologia, gosto de viajar, conhecer novas culturas e jogar basquete. 
 
 ## 🛠️ Technologies & Tools
 
-<div align="center">
+<p align="left">
 
-  <img src="https://skillicons.dev/icons?i=python,java,azure,mysql,git,docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+       width="45"
+       height="45"
+       alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+       width="45"
+       height="45"
+       alt="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"
+       width="45"
+       height="45"
+       alt="Azure"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
+       width="45"
+       height="45"
+       alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
+       width="45"
+       height="45"
+       alt="Git"/>
 
-</div>
-
+</p>
 <br>
 
 ## 📫 Connect with me
