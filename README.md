@@ -1,18 +1,18 @@
-# Bem-vindo(a) ao perfil do Joel! 👋🏾
+# Welcome to Joel's profile! 👋🏾
 
-Data Engineering Intern na BRP · Estudante de Sistemas de Informação na UNASP · Em busca de uma vaga como Junior Data Engineer
+Data Engineering Intern at BRP · Information Systems student at UNASP · Looking for a Junior Data Engineer role
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-joel--danho--portfolio.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://joel-danho-portfolio.vercel.app)
 
-## 👨🏾‍💻 Sobre mim
+## 👨🏾‍💻 About me
 
-Sou Joel, um Data Engineering Intern apaixonado por dados, tecnologia e por transformar dados brutos em soluções que ajudam outras pessoas e equipes a tomar melhores decisões.
-Além da tecnologia, gosto de viajar, conhecer novas culturas e jogar basquete. 🌍🏀
+I'm Joel, a Data Engineering Intern passionate about data, technology and turning raw data into solutions that help people and teams make better decisions.
+Beyond technology, I enjoy traveling, discovering new cultures and playing basketball. 🌍🏀
 
-- 🔭 Atualmente: Data Engineering Intern na **BRP**
-- 🎓 Formação: Bacharelado em Sistemas de Informação na **UNASP** (2025 – Ongoing)
-- 🎯 Procurando oportunidades como **Junior Data Engineer**
-- 💬 Pergunte-me sobre: Python, SQL, dbt, Snowflake e pipelines ELT
+- 🔭 Currently: Data Engineering Intern at **BRP**
+- 🎓 Education: Bachelor's degree in Information Systems at **UNASP** (2025 – Ongoing)
+- 🎯 Looking for opportunities as a **Junior Data Engineer**
+- 💬 Ask me about: Python, SQL, dbt, Snowflake and ELT pipelines
 <br>
 
 ## 🛠️ Technologies & Tools
