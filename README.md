@@ -40,11 +40,11 @@ Beyond technology, I enjoy traveling, discovering new cultures and playing baske
 
 <p align="left">
 
-  <img src="https://raw.githubusercontent.com/J0el-7/joel-danho-portfolio/master/public/logos/snowflake.svg"
+  <img src="https://joel-danho-portfolio.vercel.app/logos/snowflake.svg"
        width="45"
        height="45"
        alt="Snowflake"/>
-  <img src="https://raw.githubusercontent.com/J0el-7/joel-danho-portfolio/master/public/logos/dbt.svg"
+  <img src="https://joel-danho-portfolio.vercel.app/logos/dbt.svg"
        width="45"
        height="45"
        alt="dbt"/>
